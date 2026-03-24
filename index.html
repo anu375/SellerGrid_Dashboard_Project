@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reviews Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2>SellerGrid Dashboard</h2>
+        <div class="nav-links">
+            <a href="#">Dashboard</a>
+            <a href="#">Reviews</a>
+            <a href="#">Analytics</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <!-- Stats Cards -->
+        <div class="cards">
+            <div class="card">
+                <h3>Total Reviews</h3>
+                <p id="totalReviews">1200</p>
+            </div>
+            <div class="card positive">
+                <h3>Positive</h3>
+                <p id="positiveReviews">850</p>
+            </div>
+            <div class="card negative">
+                <h3>Negative</h3>
+                <p id="negativeReviews">350</p>
+            </div>
+        </div>
+
+        <!-- Chart -->
+        <div class="chart-container">
+            <canvas id="reviewChart"></canvas>
+        </div>
+
+        <!-- Table -->
+        <div class="table-container">
+            <h3>Recent Reviews</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Platform</th>
+                        <th>Review</th>
+                        <th>Sentiment</th>
+                    </tr>
+                </thead>
+                <tbody id="reviewTable">
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
